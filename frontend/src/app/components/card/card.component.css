@@ -1,0 +1,98 @@
+.card {
+  position: relative;
+  background: var(--white);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(53, 53, 53, 0.12);
+  max-width: 340px;
+  margin: 16px auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  letter-spacing: 0.4px;
+  border: 1px solid var(--platinum);
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 26px rgba(40, 75, 99, 0.25);
+}
+
+/* Featured Badge */
+.card-badge {
+  position: absolute;
+  top: 12px;
+  right: -40px;
+  background: linear-gradient(135deg, var(--caribbean-current), var(--indigo-dye));
+  color: var(--white);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 50px;
+  transform: rotate(45deg);
+  box-shadow: 0 4px 10px rgba(40, 75, 99, 0.3);
+}
+
+/* Title & Text */
+.card-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--indigo-dye);
+  margin-bottom: 8px;
+}
+
+.card-text {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--jet);
+  opacity: 0.9;
+  flex-grow: 1;
+}
+
+/* Info Section */
+.card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-premium,
+.card-term,
+.card-coverage {
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--platinum);
+  transition: transform 0.2s ease;
+}
+
+.card-premium {
+  font-weight: 600;
+  background: linear-gradient(135deg, var(--caribbean-current), var(--indigo-dye));
+  color: var(--white);
+}
+.card-term {
+  font-weight: 500;
+  background: var(--indigo-dye);
+  color: var(--white);
+}
+.card-coverage {
+  font-weight: 500;
+  background: var(--jet);
+  color: var(--white);
+}
+
+/* Subtle hover effect on info */
+.card-info p:hover {
+  transform: translateX(4px);
+}
+
+
+.custom-btn{
+  width:auto
+}

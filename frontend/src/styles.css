@@ -1,0 +1,45 @@
+/* You can add global styles to this file, and also import other style files */
+/* Global font */
+body {
+  font-family: 'Lato', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9fafb; /* optional light gray background */
+  color: #222; /* default text color */
+}
+
+h1, h2, h3 {
+  font-family: 'Lato', sans-serif;
+  font-weight: 700; /* bold */
+}
+
+p, span {
+  font-family: 'Lato', sans-serif;
+  font-weight: 400; /* normal */
+}
+
+small {
+  font-weight: 300; /* light */
+}
+
+:root {
+  --jet: #353535;
+  --caribbean-current: #3c6e71;
+  --white: #ffffff;
+  --platinum: #d9d9d9;
+  --indigo-dye: #284b63;
+}
+
+/* Utility */
+.container { max-width: 1100px; margin: 0 auto; }
+.btn { padding: 8px 12px; border: none; cursor: pointer; border-radius: 6px; }
+.btn.primary { background: #1976d2; color: #fff; }
+.btn.danger { background: #d32f2f; color: #fff; }
+.btn.warning { background: #ed6c02; color: #fff; }
+.btn.success { background: #2e7d32; color: #fff; }
+
+/* Navbar tweaks */
+.navbar { background: #ffffff; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+.navbar .navbar-link { margin-left: 12px; }
+.navbar .navbar-link-primary { color: #1976d2; font-weight: 600; }
+
