@@ -1,0 +1,161 @@
+:root {
+  --primary-color: #6a11cb;   /* violet-blue */
+  --secondary-color: #2575fc; /* light blue */
+  --background-gradient: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  --card-background: rgba(255, 255, 255, 0.85);
+  --text-dark: #1f2937;
+  --text-light: #6b7280;
+  --border-color: rgba(255, 255, 255, 0.3);
+  --input-bg: rgba(255, 255, 255, 0.6);
+  --error-color: #dc2626;
+  --success-color: #16a34a;
+  --shadow-color: rgba(0, 0, 0, 0.15);
+}
+
+/* --- General Body Styles --- */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  background: var(--background-gradient);
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  
+}
+.login-content{
+    margin-left: 110px;
+}
+/* --- Main Container (Centered) --- */
+.login-container {
+  /* display: flex; */
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  padding: 2rem;
+  margin-left: 500px;
+  box-sizing: border-box;
+}
+
+/* --- Glassmorphism Form Card --- */
+.login-form {
+  width: 100%;
+  max-width: 420px;
+  padding: 2.5rem;
+  background: var(--card-background);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 8px 24px var(--shadow-color);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  animation: fadeUp 0.6s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Title --- */
+.login-form h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* --- Input Group --- */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  font-size: 0.9rem;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.input-wrapper .icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-light);
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 14px 12px 42px;
+  font-size: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--input-bg);
+  color: var(--text-dark);
+  transition: all 0.3s ease;
+}
+
+.form-input:focus {
+  border-color: var(--primary-color);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(106, 17, 203, 0.2);
+  outline: none;
+}
+
+/* --- Validation Error --- */
+.validation-error {
+  color: var(--error-color);
+  font-size: 0.85rem;
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Loading --- */
+.loading-spinner {
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 1.1rem;
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+/* --- Messages --- */
+.register-message {
+  text-align: center;
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.register-message.error {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.register-message.success {
+  background: #dcfce7;
+  color: var(--success-color);
+}

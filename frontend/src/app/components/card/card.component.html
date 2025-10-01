@@ -1,0 +1,33 @@
+<div class="card">
+  <!-- Optional Badge -->
+  <div class="card-badge">Top Pick</div>
+
+  <div class="card-body">
+    <!-- Title & Content -->
+    <h4 class="card-title">{{ title }}</h4>
+    <p class="card-text">{{ content }}</p>
+
+    <!-- Policy Info -->
+    <div class="card-info">
+      <p class="card-premium">
+        <span class="label">Premium:</span> ₹{{ premium }} / month
+      </p>
+      <p class="card-term">
+        <span class="label">Term:</span> {{ term }} months
+      </p>
+      <p class="card-coverage">
+        <span class="label">Coverage:</span> ₹{{ coverage }}+
+      </p>
+    </div>
+
+    <!-- Action Button -->
+    <div class="button-group">
+      <app-custom-button
+        class="custom-btn"
+        [label]="'Buy'"
+        [color]="'secondary'"
+        (clicked)="buy()"
+      ></app-custom-button>
+    </div>
+  </div>
+</div>

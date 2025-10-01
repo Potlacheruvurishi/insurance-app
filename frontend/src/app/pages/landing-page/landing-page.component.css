@@ -1,0 +1,226 @@
+/* =======================
+   Base Theme
+======================= */
+:root {
+  --primary-color: #4b6ef5; /* bright blue */
+  --secondary-color: #7b3ff2; /* violet */
+  --accent-color: #ff7e5f; /* coral for highlights */
+  --background-color: #f9f9fb;
+  --text-dark: #1a1a1a;
+  --text-light: #ffffff;
+}
+
+/* =======================
+   Layout
+======================= */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: var(--background-color);
+  color: var(--text-dark);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* =======================
+   Header
+======================= */
+.header {
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  padding: 15px 0;
+  color: var(--text-light);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-link, .nav-link-primary {
+  text-decoration: none;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.nav-link-primary {
+  padding: 8px 16px;
+  background: var(--accent-color);
+  border-radius: 8px;
+  color: #fff;
+  transition: 0.3s;
+}
+.nav-link-primary:hover {
+  opacity: 0.85;
+}
+
+/* =======================
+   Hero
+======================= */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #e0e7ff, #ede9fe);
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+.text-accent {
+  color: var(--secondary-color);
+}
+.hero-description {
+  margin: 20px 0;
+  font-size: 1.1rem;
+  color: #444;
+}
+.hero-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* =======================
+   Buttons
+======================= */
+.btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background: var(--primary-color);
+  color: var(--text-light);
+}
+.btn-primary:hover {
+  background: var(--secondary-color);
+}
+
+.btn-secondary {
+  background: #ffffff;
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+}
+.btn-secondary:hover {
+  background: var(--primary-color);
+  color: #fff;
+}
+
+.btn-outline {
+  border: 2px solid var(--text-light);
+  color: var(--text-light);
+}
+.btn-outline:hover {
+  background: var(--text-light);
+  color: var(--primary-color);
+}
+
+.btn-large {
+  padding: 14px 28px;
+  font-size: 1.1rem;
+}
+
+/* =======================
+   Features
+======================= */
+.features {
+  padding: 80px 20px;
+  background: #fff;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.section-title {
+  font-size: 2rem;
+  color: var(--primary-color);
+}
+.section-description {
+  color: #555;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+.feature-card {
+  background: #f4f4ff;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+.feature-icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.feature-title {
+  font-size: 1.25rem;
+  color: var(--secondary-color);
+}
+
+/* =======================
+   CTA
+======================= */
+.cta-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  text-align: center;
+  color: var(--text-light);
+  border-radius: 12px 12px 0 0;
+}
+.cta-title {
+  font-size: 2rem;
+}
+.cta-description {
+  margin: 15px 0;
+  font-size: 1.1rem;
+}
+
+/* =======================
+   Footer
+======================= */
+.footer {
+  background: #1a1a2e;
+  color: var(--text-light);
+  padding: 40px 20px;
+}
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.footer-column h4 {
+  margin-bottom: 10px;
+}
+.footer-column a {
+  display: block;
+  margin: 5px 0;
+  color: #ddd;
+  text-decoration: none;
+}
+.footer-column a:hover {
+  color: var(--accent-color);
+}

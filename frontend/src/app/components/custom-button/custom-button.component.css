@@ -1,0 +1,57 @@
+/* src/app/custom-button/custom-button.component.css */
+
+.btn {
+  width: auto;
+            padding: 14px;
+            font-size: 1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 1rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #4b6b8d;
+  color: white;
+}
+
+.btn-primary:hover:enabled{
+    background-color: #0056b3;
+}
+
+.btn-accent {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-accent:hover:enabled{
+    background-color:#5a6268;
+}
+
+.btn-warn {
+  background-color: #ffc107;
+  color: black;
+}
+.btn-warn:hover:enabled{
+    background-color:#e0a800;
+}
+.btn-secondary {
+  background-color: #4d9a5f;
+  color: white;
+  width:100%;
+}
+.btn-secondary:hover:enabled{
+    background-color:#218838;
+}
+
+.btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn:hover:enabled {
+  opacity: 0.9;
+}
